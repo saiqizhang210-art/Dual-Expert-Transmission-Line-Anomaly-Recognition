@@ -1,0 +1,23 @@
+{
+  "anomaly_images": 86,
+  "normal_images": 115,
+  "anomaly_accepted": 71,
+  "anomaly_reviewed": 15,
+  "anomaly_correct": 71,
+  "accepted_errors": 0,
+  "anomaly_coverage": 0.8255813953488372,
+  "selective_accuracy": 1.0,
+  "selective_risk": 0.0,
+  "broken_recall": 0.7796610169491526,
+  "foreign_recall": 0.8666666666666667,
+  "bird_recall": 1.0,
+  "macro_recall": 0.8821092278719398,
+  "normal_false_alarms": 7,
+  "normal_fpr": 0.06086956521739131,
+  "false_broken": 3,
+  "false_foreign": 3,
+  "false_bird": 1,
+  "combined_automatic_accuracy": 0.8905472636815921,
+  "method": "FullyTrained-YOLOv8m",
+  "seed": 44
+}

@@ -1,0 +1,8 @@
+path: /root/autodl-tmp/runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class
+train: images/train
+val: images/val
+names:
+  0: broken
+  1: foreign
+  2: bird
+nc: 3

@@ -1,0 +1,4 @@
+﻿method,seed,max_epochs,patience,actual_epochs,best_epoch,best_metric_name,best_metric,final_metric,early_stopped,reached_epoch_cap,distance_best_epoch_to_training_end,cap_limited_warning
+FullyTrained-YOLOv8m,42,120,25,118,94,metrics/mAP50-95(B),0.50728,0.49872,True,False,24,False
+FullyTrained-YOLOv8m,43,120,25,90,66,metrics/mAP50-95(B),0.49831,0.48837,True,False,24,False
+FullyTrained-YOLOv8m,44,120,25,89,65,metrics/mAP50-95(B),0.50165,0.47921,True,False,24,False

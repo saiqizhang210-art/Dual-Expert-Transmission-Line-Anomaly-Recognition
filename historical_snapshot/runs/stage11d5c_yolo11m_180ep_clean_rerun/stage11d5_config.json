@@ -1,0 +1,28 @@
+{
+  "version": "stage11d5c_yolo11m_180ep_clean_rerun_v1_20260816",
+  "data_yaml": "/root/autodl-tmp/runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class/data.yaml",
+  "pretrained": "/root/yolo11m.pt",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "max_epochs": 180,
+  "patience": 25,
+  "imgsz": 960,
+  "batch": 8,
+  "optimizer": "auto",
+  "lr0": 0.01,
+  "lrf": 0.01,
+  "weight_decay": 0.0005,
+  "warmup_epochs": 3.0,
+  "close_mosaic": 10,
+  "mosaic": 1.0,
+  "fixed_thresholds": {
+    "broken": 0.3,
+    "foreign": 0.25,
+    "bird": 0.25
+  },
+  "winner_rule": "raw maximum confidence among classes passing the fixed class-specific thresholds",
+  "scientific_scope": "Fully-trained unified YOLO11m stress test addressing optimization sufficiency / premature cutoff. Not claimed to be exactly training-compute matched to A4's historical specialist training lineage."
+}

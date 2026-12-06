@@ -1,0 +1,7 @@
+﻿image_path,seg_iou,det_iou,delta,case_type
+/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/val/positive_7a871e4e00e53918.jpg,0.7700953885412236,0.2201562474083166,0.549939141132907,seg_spatial_advantage
+/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/val/positive_493de88f6d41582f.jpg,0.7313371616078753,0.18176346674691543,0.5495736948609599,seg_spatial_advantage
+/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/val/positive_efdc090d56c7dcc9.jpg,0.8023057467207811,0.25528853839185806,0.5470172083289231,seg_spatial_advantage
+/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/val/positive_16447f8e61ede69b.jpg,0.352085701703178,0.4665048428166869,-0.11441914111350893,det_advantage_or_seg_failure
+/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/val/positive_9e3ac1dfd5cc3fd1.jpg,0.32103437401450646,0.3210265646105358,7.80940397065999e-06,det_advantage_or_seg_failure
+/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/val/positive_db18e6c3040f5abb.jpg,0.5601952277657267,0.4530066815144766,0.10718854625125013,det_advantage_or_seg_failure

@@ -1,0 +1,4 @@
+﻿method,seed,weight,init,recipe,max_epochs,patience,imgsz,train_batch
+FullyTrained-YOLOv8m,42,/root/autodl-tmp/runs/stage11d1e_fully_trained_unified_baselines/training/FullyTrained-YOLOv8m/seed_42/FullyTrained-YOLOv8m/weights/best.pt,/root/autodl-tmp/pretrained/yolov8m.pt,matched_yolov8m_recipe,120,25,960,8
+FullyTrained-YOLOv8m,43,/root/autodl-tmp/runs/stage11d1e_fully_trained_unified_baselines/training/FullyTrained-YOLOv8m/seed_43/FullyTrained-YOLOv8m/weights/best.pt,/root/autodl-tmp/pretrained/yolov8m.pt,matched_yolov8m_recipe,120,25,960,8
+FullyTrained-YOLOv8m,44,/root/autodl-tmp/runs/stage11d1e_fully_trained_unified_baselines/training/FullyTrained-YOLOv8m/seed_44/FullyTrained-YOLOv8m/weights/best.pt,/root/autodl-tmp/pretrained/yolov8m.pt,matched_yolov8m_recipe,120,25,960,8

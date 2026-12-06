@@ -1,0 +1,3 @@
+﻿task,baseline_yaml,class_names,train_count,val_count,test_count,train_val_overlap,train_test_overlap,val_test_overlap,system_test_exact_path_overlap,system_test_basename_overlap,basename_overlap_examples
+segment,/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/segment/data.yaml,broken_strand,429,51,62,0,0,0,0,0,
+detect,/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml,foreign_object|bird_nest,2956,368,386,0,0,0,0,0,

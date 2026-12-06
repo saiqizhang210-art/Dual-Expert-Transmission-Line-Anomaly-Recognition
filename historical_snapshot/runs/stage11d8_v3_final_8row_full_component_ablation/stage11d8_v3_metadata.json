@@ -1,0 +1,175 @@
+{
+  "experiment": "Final 8-row matched full-component ablation",
+  "training_performed": false,
+  "gpu_inference_performed": false,
+  "threshold_retuning_performed": false,
+  "fixed_test_set_size": 201,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "baseline_cache_root": "/root/autodl-tmp/runs/stage9b2b_matched_seed_system_ablation_evaluation_v2/baseline_score_cache",
+  "hn_cache_root": "/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3",
+  "formal_class_thresholds": {
+    "broken": 0.3,
+    "foreign": 0.25,
+    "bird": 0.25
+  },
+  "global_threshold_ablation": 0.25,
+  "newly_supplemented_variants": [
+    "C0",
+    "C1",
+    "C4",
+    "C5"
+  ],
+  "variants": [
+    {
+      "id": "C0",
+      "name": "Basic",
+      "seg": "baseline",
+      "det": "baseline",
+      "gate": "none",
+      "selective": false,
+      "seg_hn": 0,
+      "det_hn": 0,
+      "class_gate": 0,
+      "selective_decision": 0,
+      "newly_computed": 1
+    },
+    {
+      "id": "C1",
+      "name": "+ Class Gate",
+      "seg": "baseline",
+      "det": "baseline",
+      "gate": "class",
+      "selective": false,
+      "seg_hn": 0,
+      "det_hn": 0,
+      "class_gate": 1,
+      "selective_decision": 0,
+      "newly_computed": 1
+    },
+    {
+      "id": "C2",
+      "name": "+ Selective",
+      "seg": "baseline",
+      "det": "baseline",
+      "gate": "class",
+      "selective": true,
+      "seg_hn": 0,
+      "det_hn": 0,
+      "class_gate": 1,
+      "selective_decision": 1,
+      "newly_computed": 0
+    },
+    {
+      "id": "C3",
+      "name": "Proposed",
+      "seg": "hn",
+      "det": "baseline",
+      "gate": "class",
+      "selective": true,
+      "seg_hn": 1,
+      "det_hn": 0,
+      "class_gate": 1,
+      "selective_decision": 1,
+      "newly_computed": 0
+    },
+    {
+      "id": "C4",
+      "name": "Proposed w/o Class Gate",
+      "seg": "hn",
+      "det": "baseline",
+      "gate": "global",
+      "selective": true,
+      "seg_hn": 1,
+      "det_hn": 0,
+      "class_gate": 0,
+      "selective_decision": 1,
+      "newly_computed": 1
+    },
+    {
+      "id": "C5",
+      "name": "Proposed w/o Selective",
+      "seg": "hn",
+      "det": "baseline",
+      "gate": "class",
+      "selective": false,
+      "seg_hn": 1,
+      "det_hn": 0,
+      "class_gate": 1,
+      "selective_decision": 0,
+      "newly_computed": 1
+    },
+    {
+      "id": "C6",
+      "name": "Det-HN",
+      "seg": "baseline",
+      "det": "hn",
+      "gate": "class",
+      "selective": true,
+      "seg_hn": 0,
+      "det_hn": 1,
+      "class_gate": 1,
+      "selective_decision": 1,
+      "newly_computed": 0
+    },
+    {
+      "id": "C7",
+      "name": "Dual-HN",
+      "seg": "hn",
+      "det": "hn",
+      "gate": "class",
+      "selective": true,
+      "seg_hn": 1,
+      "det_hn": 1,
+      "class_gate": 1,
+      "selective_decision": 1,
+      "newly_computed": 0
+    }
+  ],
+  "module_effects": [
+    {
+      "effect": "Class Gate incremental effect (baseline experts)",
+      "source": "C1",
+      "reference": "C0"
+    },
+    {
+      "effect": "Selective Decision incremental effect (baseline experts)",
+      "source": "C2",
+      "reference": "C1"
+    },
+    {
+      "effect": "Seg-HN contribution",
+      "source": "C3",
+      "reference": "C2"
+    },
+    {
+      "effect": "Class-specific Gate contribution in Proposed",
+      "source": "C3",
+      "reference": "C4"
+    },
+    {
+      "effect": "Selective Decision contribution in Proposed",
+      "source": "C3",
+      "reference": "C5"
+    },
+    {
+      "effect": "Detector-HN contribution",
+      "source": "C6",
+      "reference": "C2"
+    },
+    {
+      "effect": "Dual-HN contribution",
+      "source": "C7",
+      "reference": "C2"
+    },
+    {
+      "effect": "Proposed versus Dual-HN",
+      "source": "C3",
+      "reference": "C7"
+    }
+  ],
+  "locked_result_audit_warnings": []
+}

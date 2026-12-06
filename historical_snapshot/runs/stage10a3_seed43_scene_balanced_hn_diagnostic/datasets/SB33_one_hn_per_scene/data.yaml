@@ -1,0 +1,6 @@
+path: /root/autodl-tmp/runs/stage10a3_seed43_scene_balanced_hn_diagnostic/datasets/SB33_one_hn_per_scene
+train: images/train
+val: /root/autodl-tmp/runs/stage10a05_controlled_hn_datasets/C0_random_negative_exposure_control/images/val
+names:
+  0: broken_strand
+nc: 1

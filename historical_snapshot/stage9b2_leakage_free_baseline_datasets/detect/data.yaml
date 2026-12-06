@@ -1,0 +1,7 @@
+path: /root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: foreign_object
+  1: bird_nest

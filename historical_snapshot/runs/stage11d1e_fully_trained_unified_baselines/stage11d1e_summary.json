@@ -1,0 +1,43 @@
+{
+  "version": "stage11d1e_fully_trained_unified_v1_20260809",
+  "data_yaml": "/root/autodl-tmp/runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class/data.yaml",
+  "fixed201": {
+    "images": 201,
+    "anomaly": 86,
+    "normal": 115,
+    "used_for_training": false,
+    "used_for_early_stopping": false,
+    "used_for_threshold_selection": false
+  },
+  "training_protocol": {
+    "max_epochs": 120,
+    "patience": 25,
+    "imgsz": 960,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "selection": "validation best.pt",
+    "goal": "rule out premature 25-epoch termination of standard unified baselines"
+  },
+  "leakage_audit": {
+    "version": "stage11d1e_fully_trained_unified_v1_20260809",
+    "data_yaml": "/root/autodl-tmp/runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class/data.yaml",
+    "fixed201_images": 201,
+    "splits": {
+      "train": {
+        "images": 2972,
+        "exact_fixed201_overlap": 0
+      },
+      "val": {
+        "images": 330,
+        "exact_fixed201_overlap": 0
+      }
+    },
+    "exact_fixed201_overlap": 0,
+    "overlap_paths": []
+  },
+  "cap_limited_warnings": [],
+  "interpretation_rule": "If any method reaches the 120-epoch cap and its best epoch lies within the last 10 epochs, do not claim convergence saturation; extend that method's cap before final paper conclusions."
+}

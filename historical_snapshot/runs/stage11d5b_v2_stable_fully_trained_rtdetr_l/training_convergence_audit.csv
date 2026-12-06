@@ -1,0 +1,4 @@
+﻿seed,actual_epochs,best_epoch_by_map50_95,best_val_map50_95,hit_epoch_cap,nan_loss_epochs,best_weight
+42,120,103,0.4189,True,0,/root/autodl-tmp/runs/stage11d5b_v2_stable_fully_trained_rtdetr_l/training/seed_42/Stable-FullyTrained-RTDETR-L/weights/best.pt
+43,120,117,0.42839,True,0,/root/autodl-tmp/runs/stage11d5b_v2_stable_fully_trained_rtdetr_l/training/seed_43/Stable-FullyTrained-RTDETR-L/weights/best.pt
+44,120,120,0.4654,True,0,/root/autodl-tmp/runs/stage11d5b_v2_stable_fully_trained_rtdetr_l/training/seed_44/Stable-FullyTrained-RTDETR-L/weights/best.pt

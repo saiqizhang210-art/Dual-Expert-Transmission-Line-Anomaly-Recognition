@@ -1,0 +1,193 @@
+﻿variant_id,variant_name,seed,gt,gt_name,prediction,prediction_name,count
+A3,Matched baseline,42,0,broken_strand,0,broken_strand,52
+A3,Matched baseline,42,0,broken_strand,1,foreign_object,1
+A3,Matched baseline,42,0,broken_strand,2,bird_nest,0
+A3,Matched baseline,42,0,broken_strand,4,normal_or_review,6
+A3,Matched baseline,42,1,foreign_object,0,broken_strand,0
+A3,Matched baseline,42,1,foreign_object,1,foreign_object,12
+A3,Matched baseline,42,1,foreign_object,2,bird_nest,0
+A3,Matched baseline,42,1,foreign_object,4,normal_or_review,3
+A3,Matched baseline,42,2,bird_nest,0,broken_strand,0
+A3,Matched baseline,42,2,bird_nest,1,foreign_object,0
+A3,Matched baseline,42,2,bird_nest,2,bird_nest,11
+A3,Matched baseline,42,2,bird_nest,4,normal_or_review,1
+A3,Matched baseline,42,3,normal,0,broken_strand,6
+A3,Matched baseline,42,3,normal,1,foreign_object,1
+A3,Matched baseline,42,3,normal,2,bird_nest,1
+A3,Matched baseline,42,3,normal,4,normal_or_review,107
+A4,Segmentation HN only,42,0,broken_strand,0,broken_strand,54
+A4,Segmentation HN only,42,0,broken_strand,1,foreign_object,0
+A4,Segmentation HN only,42,0,broken_strand,2,bird_nest,0
+A4,Segmentation HN only,42,0,broken_strand,4,normal_or_review,5
+A4,Segmentation HN only,42,1,foreign_object,0,broken_strand,1
+A4,Segmentation HN only,42,1,foreign_object,1,foreign_object,12
+A4,Segmentation HN only,42,1,foreign_object,2,bird_nest,0
+A4,Segmentation HN only,42,1,foreign_object,4,normal_or_review,2
+A4,Segmentation HN only,42,2,bird_nest,0,broken_strand,0
+A4,Segmentation HN only,42,2,bird_nest,1,foreign_object,0
+A4,Segmentation HN only,42,2,bird_nest,2,bird_nest,11
+A4,Segmentation HN only,42,2,bird_nest,4,normal_or_review,1
+A4,Segmentation HN only,42,3,normal,0,broken_strand,1
+A4,Segmentation HN only,42,3,normal,1,foreign_object,1
+A4,Segmentation HN only,42,3,normal,2,bird_nest,1
+A4,Segmentation HN only,42,3,normal,4,normal_or_review,112
+A5,Detector HN only,42,0,broken_strand,0,broken_strand,52
+A5,Detector HN only,42,0,broken_strand,1,foreign_object,1
+A5,Detector HN only,42,0,broken_strand,2,bird_nest,0
+A5,Detector HN only,42,0,broken_strand,4,normal_or_review,6
+A5,Detector HN only,42,1,foreign_object,0,broken_strand,0
+A5,Detector HN only,42,1,foreign_object,1,foreign_object,14
+A5,Detector HN only,42,1,foreign_object,2,bird_nest,0
+A5,Detector HN only,42,1,foreign_object,4,normal_or_review,1
+A5,Detector HN only,42,2,bird_nest,0,broken_strand,0
+A5,Detector HN only,42,2,bird_nest,1,foreign_object,0
+A5,Detector HN only,42,2,bird_nest,2,bird_nest,11
+A5,Detector HN only,42,2,bird_nest,4,normal_or_review,1
+A5,Detector HN only,42,3,normal,0,broken_strand,6
+A5,Detector HN only,42,3,normal,1,foreign_object,1
+A5,Detector HN only,42,3,normal,2,bird_nest,1
+A5,Detector HN only,42,3,normal,4,normal_or_review,107
+A7,Full method,42,0,broken_strand,0,broken_strand,54
+A7,Full method,42,0,broken_strand,1,foreign_object,0
+A7,Full method,42,0,broken_strand,2,bird_nest,0
+A7,Full method,42,0,broken_strand,4,normal_or_review,5
+A7,Full method,42,1,foreign_object,0,broken_strand,1
+A7,Full method,42,1,foreign_object,1,foreign_object,13
+A7,Full method,42,1,foreign_object,2,bird_nest,0
+A7,Full method,42,1,foreign_object,4,normal_or_review,1
+A7,Full method,42,2,bird_nest,0,broken_strand,0
+A7,Full method,42,2,bird_nest,1,foreign_object,0
+A7,Full method,42,2,bird_nest,2,bird_nest,11
+A7,Full method,42,2,bird_nest,4,normal_or_review,1
+A7,Full method,42,3,normal,0,broken_strand,1
+A7,Full method,42,3,normal,1,foreign_object,1
+A7,Full method,42,3,normal,2,bird_nest,1
+A7,Full method,42,3,normal,4,normal_or_review,112
+A3,Matched baseline,43,0,broken_strand,0,broken_strand,53
+A3,Matched baseline,43,0,broken_strand,1,foreign_object,0
+A3,Matched baseline,43,0,broken_strand,2,bird_nest,0
+A3,Matched baseline,43,0,broken_strand,4,normal_or_review,6
+A3,Matched baseline,43,1,foreign_object,0,broken_strand,1
+A3,Matched baseline,43,1,foreign_object,1,foreign_object,13
+A3,Matched baseline,43,1,foreign_object,2,bird_nest,0
+A3,Matched baseline,43,1,foreign_object,4,normal_or_review,1
+A3,Matched baseline,43,2,bird_nest,0,broken_strand,1
+A3,Matched baseline,43,2,bird_nest,1,foreign_object,0
+A3,Matched baseline,43,2,bird_nest,2,bird_nest,11
+A3,Matched baseline,43,2,bird_nest,4,normal_or_review,0
+A3,Matched baseline,43,3,normal,0,broken_strand,12
+A3,Matched baseline,43,3,normal,1,foreign_object,1
+A3,Matched baseline,43,3,normal,2,bird_nest,1
+A3,Matched baseline,43,3,normal,4,normal_or_review,101
+A4,Segmentation HN only,43,0,broken_strand,0,broken_strand,54
+A4,Segmentation HN only,43,0,broken_strand,1,foreign_object,0
+A4,Segmentation HN only,43,0,broken_strand,2,bird_nest,0
+A4,Segmentation HN only,43,0,broken_strand,4,normal_or_review,5
+A4,Segmentation HN only,43,1,foreign_object,0,broken_strand,1
+A4,Segmentation HN only,43,1,foreign_object,1,foreign_object,13
+A4,Segmentation HN only,43,1,foreign_object,2,bird_nest,0
+A4,Segmentation HN only,43,1,foreign_object,4,normal_or_review,1
+A4,Segmentation HN only,43,2,bird_nest,0,broken_strand,0
+A4,Segmentation HN only,43,2,bird_nest,1,foreign_object,0
+A4,Segmentation HN only,43,2,bird_nest,2,bird_nest,12
+A4,Segmentation HN only,43,2,bird_nest,4,normal_or_review,0
+A4,Segmentation HN only,43,3,normal,0,broken_strand,0
+A4,Segmentation HN only,43,3,normal,1,foreign_object,1
+A4,Segmentation HN only,43,3,normal,2,bird_nest,1
+A4,Segmentation HN only,43,3,normal,4,normal_or_review,113
+A5,Detector HN only,43,0,broken_strand,0,broken_strand,53
+A5,Detector HN only,43,0,broken_strand,1,foreign_object,0
+A5,Detector HN only,43,0,broken_strand,2,bird_nest,0
+A5,Detector HN only,43,0,broken_strand,4,normal_or_review,6
+A5,Detector HN only,43,1,foreign_object,0,broken_strand,1
+A5,Detector HN only,43,1,foreign_object,1,foreign_object,12
+A5,Detector HN only,43,1,foreign_object,2,bird_nest,0
+A5,Detector HN only,43,1,foreign_object,4,normal_or_review,2
+A5,Detector HN only,43,2,bird_nest,0,broken_strand,1
+A5,Detector HN only,43,2,bird_nest,1,foreign_object,0
+A5,Detector HN only,43,2,bird_nest,2,bird_nest,11
+A5,Detector HN only,43,2,bird_nest,4,normal_or_review,0
+A5,Detector HN only,43,3,normal,0,broken_strand,12
+A5,Detector HN only,43,3,normal,1,foreign_object,1
+A5,Detector HN only,43,3,normal,2,bird_nest,1
+A5,Detector HN only,43,3,normal,4,normal_or_review,101
+A7,Full method,43,0,broken_strand,0,broken_strand,54
+A7,Full method,43,0,broken_strand,1,foreign_object,0
+A7,Full method,43,0,broken_strand,2,bird_nest,0
+A7,Full method,43,0,broken_strand,4,normal_or_review,5
+A7,Full method,43,1,foreign_object,0,broken_strand,1
+A7,Full method,43,1,foreign_object,1,foreign_object,12
+A7,Full method,43,1,foreign_object,2,bird_nest,0
+A7,Full method,43,1,foreign_object,4,normal_or_review,2
+A7,Full method,43,2,bird_nest,0,broken_strand,0
+A7,Full method,43,2,bird_nest,1,foreign_object,0
+A7,Full method,43,2,bird_nest,2,bird_nest,11
+A7,Full method,43,2,bird_nest,4,normal_or_review,1
+A7,Full method,43,3,normal,0,broken_strand,0
+A7,Full method,43,3,normal,1,foreign_object,1
+A7,Full method,43,3,normal,2,bird_nest,1
+A7,Full method,43,3,normal,4,normal_or_review,113
+A3,Matched baseline,44,0,broken_strand,0,broken_strand,53
+A3,Matched baseline,44,0,broken_strand,1,foreign_object,1
+A3,Matched baseline,44,0,broken_strand,2,bird_nest,0
+A3,Matched baseline,44,0,broken_strand,4,normal_or_review,5
+A3,Matched baseline,44,1,foreign_object,0,broken_strand,1
+A3,Matched baseline,44,1,foreign_object,1,foreign_object,13
+A3,Matched baseline,44,1,foreign_object,2,bird_nest,0
+A3,Matched baseline,44,1,foreign_object,4,normal_or_review,1
+A3,Matched baseline,44,2,bird_nest,0,broken_strand,0
+A3,Matched baseline,44,2,bird_nest,1,foreign_object,0
+A3,Matched baseline,44,2,bird_nest,2,bird_nest,11
+A3,Matched baseline,44,2,bird_nest,4,normal_or_review,1
+A3,Matched baseline,44,3,normal,0,broken_strand,6
+A3,Matched baseline,44,3,normal,1,foreign_object,0
+A3,Matched baseline,44,3,normal,2,bird_nest,1
+A3,Matched baseline,44,3,normal,4,normal_or_review,108
+A4,Segmentation HN only,44,0,broken_strand,0,broken_strand,52
+A4,Segmentation HN only,44,0,broken_strand,1,foreign_object,1
+A4,Segmentation HN only,44,0,broken_strand,2,bird_nest,0
+A4,Segmentation HN only,44,0,broken_strand,4,normal_or_review,6
+A4,Segmentation HN only,44,1,foreign_object,0,broken_strand,0
+A4,Segmentation HN only,44,1,foreign_object,1,foreign_object,13
+A4,Segmentation HN only,44,1,foreign_object,2,bird_nest,0
+A4,Segmentation HN only,44,1,foreign_object,4,normal_or_review,2
+A4,Segmentation HN only,44,2,bird_nest,0,broken_strand,0
+A4,Segmentation HN only,44,2,bird_nest,1,foreign_object,0
+A4,Segmentation HN only,44,2,bird_nest,2,bird_nest,11
+A4,Segmentation HN only,44,2,bird_nest,4,normal_or_review,1
+A4,Segmentation HN only,44,3,normal,0,broken_strand,2
+A4,Segmentation HN only,44,3,normal,1,foreign_object,0
+A4,Segmentation HN only,44,3,normal,2,bird_nest,1
+A4,Segmentation HN only,44,3,normal,4,normal_or_review,112
+A5,Detector HN only,44,0,broken_strand,0,broken_strand,53
+A5,Detector HN only,44,0,broken_strand,1,foreign_object,0
+A5,Detector HN only,44,0,broken_strand,2,bird_nest,0
+A5,Detector HN only,44,0,broken_strand,4,normal_or_review,6
+A5,Detector HN only,44,1,foreign_object,0,broken_strand,1
+A5,Detector HN only,44,1,foreign_object,1,foreign_object,13
+A5,Detector HN only,44,1,foreign_object,2,bird_nest,0
+A5,Detector HN only,44,1,foreign_object,4,normal_or_review,1
+A5,Detector HN only,44,2,bird_nest,0,broken_strand,0
+A5,Detector HN only,44,2,bird_nest,1,foreign_object,0
+A5,Detector HN only,44,2,bird_nest,2,bird_nest,11
+A5,Detector HN only,44,2,bird_nest,4,normal_or_review,1
+A5,Detector HN only,44,3,normal,0,broken_strand,6
+A5,Detector HN only,44,3,normal,1,foreign_object,2
+A5,Detector HN only,44,3,normal,2,bird_nest,2
+A5,Detector HN only,44,3,normal,4,normal_or_review,105
+A7,Full method,44,0,broken_strand,0,broken_strand,52
+A7,Full method,44,0,broken_strand,1,foreign_object,0
+A7,Full method,44,0,broken_strand,2,bird_nest,0
+A7,Full method,44,0,broken_strand,4,normal_or_review,7
+A7,Full method,44,1,foreign_object,0,broken_strand,0
+A7,Full method,44,1,foreign_object,1,foreign_object,14
+A7,Full method,44,1,foreign_object,2,bird_nest,0
+A7,Full method,44,1,foreign_object,4,normal_or_review,1
+A7,Full method,44,2,bird_nest,0,broken_strand,0
+A7,Full method,44,2,bird_nest,1,foreign_object,0
+A7,Full method,44,2,bird_nest,2,bird_nest,11
+A7,Full method,44,2,bird_nest,4,normal_or_review,1
+A7,Full method,44,3,normal,0,broken_strand,2
+A7,Full method,44,3,normal,1,foreign_object,2
+A7,Full method,44,3,normal,2,bird_nest,2
+A7,Full method,44,3,normal,4,normal_or_review,109

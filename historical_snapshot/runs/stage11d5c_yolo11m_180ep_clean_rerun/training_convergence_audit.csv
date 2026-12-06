@@ -1,0 +1,4 @@
+﻿seed,actual_epochs,best_epoch_by_map50_95,best_val_map50_95,hit_epoch_cap,best_weight
+42,180,164,0.5033,True,/root/autodl-tmp/runs/stage11d5c_yolo11m_180ep_clean_rerun/training/seed_42/FullyTrained-YOLO11m/weights/best.pt
+43,167,142,0.50017,False,/root/autodl-tmp/runs/stage11d5c_yolo11m_180ep_clean_rerun/training/seed_43/FullyTrained-YOLO11m/weights/best.pt
+44,170,145,0.49887,False,/root/autodl-tmp/runs/stage11d5c_yolo11m_180ep_clean_rerun/training/seed_44/FullyTrained-YOLO11m/weights/best.pt

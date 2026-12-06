@@ -1,0 +1,161 @@
+
+DATASET: /root/autodl-tmp/broken_strand_seg_all_labeled
+broken_strand_seg_all_labeled | images=0 | txt=1 | symlinks=0 | missing_targets=0
+broken_strand_seg_all_labeled/images/all | images=517 | txt=0 | symlinks=0 | missing_targets=0
+broken_strand_seg_all_labeled/labels/all | images=0 | txt=517 | symlinks=0 | missing_targets=0
+
+DATASET: /root/autodl-tmp/broken_strand_negative_test
+broken_strand_negative_test/images/all | images=271 | txt=0 | symlinks=0 | missing_targets=0
+broken_strand_negative_test/source_labels | images=0 | txt=271 | symlinks=0 | missing_targets=0
+
+DATASET: /root/autodl-tmp/foreign_bird_large_2class_seed42
+foreign_bird_large_2class_seed42 | images=0 | txt=1 | symlinks=0 | missing_targets=0
+foreign_bird_large_2class_seed42/images/test | images=386 | txt=0 | symlinks=0 | missing_targets=0
+foreign_bird_large_2class_seed42/images/train | images=3062 | txt=0 | symlinks=0 | missing_targets=0
+foreign_bird_large_2class_seed42/images/valid | images=382 | txt=0 | symlinks=0 | missing_targets=0
+foreign_bird_large_2class_seed42/labels/test | images=0 | txt=386 | symlinks=0 | missing_targets=0
+foreign_bird_large_2class_seed42/labels/train | images=0 | txt=3062 | symlinks=0 | missing_targets=0
+foreign_bird_large_2class_seed42/labels/valid | images=0 | txt=382 | symlinks=0 | missing_targets=0
+
+DATASET: /root/autodl-tmp/final_yolo_dataset_3class_rebalanced
+final_yolo_dataset_3class_rebalanced | images=0 | txt=1 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/images/test | images=86 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/images/train | images=594 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/images/val | images=169 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/labels/test | images=0 | txt=86 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/labels/train | images=0 | txt=594 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/labels/val | images=0 | txt=169 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_distance/test | images=86 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_distance/train | images=594 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_distance/val | images=169 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_masks/test | images=86 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_masks/train | images=594 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_masks/val | images=169 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_masks_dilated/test | images=86 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_masks_dilated/train | images=594 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_masks_dilated/val | images=169 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_probs/test | images=86 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_probs/train | images=594 | txt=0 | symlinks=0 | missing_targets=0
+final_yolo_dataset_3class_rebalanced/seg_prior_probs/val | images=169 | txt=0 | symlinks=0 | missing_targets=0
+
+DATASET: /root/autodl-tmp/stage9b2_leakage_free_baseline_datasets
+stage9b2_leakage_free_baseline_datasets/detect/images/test | images=386 | txt=0 | symlinks=386 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/detect/images/train | images=2956 | txt=0 | symlinks=2956 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/detect/images/val | images=368 | txt=0 | symlinks=368 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/detect/labels/test | images=0 | txt=386 | symlinks=386 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/detect/labels/train | images=0 | txt=2956 | symlinks=2956 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/detect/labels/val | images=0 | txt=368 | symlinks=368 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/segment/images/test | images=62 | txt=0 | symlinks=62 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/segment/images/train | images=429 | txt=0 | symlinks=429 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/segment/images/val | images=51 | txt=0 | symlinks=51 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/segment/labels/test | images=0 | txt=62 | symlinks=35 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/segment/labels/train | images=0 | txt=429 | symlinks=280 | missing_targets=0
+stage9b2_leakage_free_baseline_datasets/segment/labels/val | images=0 | txt=51 | symlinks=35 | missing_targets=0
+
+DATASET: /root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/detector/images/train | images=2601 | txt=0 | symlinks=2601 | missing_targets=0
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/detector/images/val | images=281 | txt=0 | symlinks=281 | missing_targets=0
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/detector/labels/train | images=0 | txt=2601 | symlinks=0 | missing_targets=0
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/detector/labels/val | images=0 | txt=281 | symlinks=0 | missing_targets=0
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/train | images=415 | txt=0 | symlinks=415 | missing_targets=0
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/images/val | images=55 | txt=0 | symlinks=55 | missing_targets=0
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/labels/train | images=0 | txt=415 | symlinks=0 | missing_targets=0
+runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/labels/val | images=0 | txt=55 | symlinks=0 | missing_targets=0
+
+DATASET: /root/autodl-tmp/runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class
+runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class/images/train | images=2972 | txt=0 | symlinks=2972 | missing_targets=0
+runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class/images/val | images=330 | txt=0 | symlinks=330 | missing_targets=0
+runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class/labels/train | images=0 | txt=2972 | symlinks=0 | missing_targets=0
+runs/stage11b1_unified_3class_detector_baseline/dataset_unified_3class/labels/val | images=0 | txt=330 | symlinks=0 | missing_targets=0
+
+MODEL WEIGHTS:
+runs/broken_strand_seg517_3runs/yolov8s_seg_img640_seg517_seed42/weights/best.pt | 22.76 MB
+runs/broken_strand_seg517_3runs/yolov8s_seg_img640_seg517_seed43/weights/best.pt | 22.76 MB
+runs/broken_strand_seg517_3runs/yolov8s_seg_img640_seg517_seed44/weights/best.pt | 22.76 MB
+runs/cd_obb_yolo/yolov8s_obb_img1280_cd_direction/weights/best.pt | 22.27 MB
+runs/conductor_prior_unetpp_effb3_img896_batch8/best.pt | 152.24 MB
+runs/conductor_prior_unetpp_effb3_img896_full/best.pt | 152.24 MB
+runs/foreign_bird_det_2class_3runs/yolov8m_img960_foreign_bird_seed42/weights/best.pt | 49.69 MB
+runs/foreign_bird_large_2class_3runs/yolov8m_img960_large_seed42/weights/best.pt | 49.69 MB
+runs/foreign_bird_large_2class_3runs/yolov8m_img960_large_seed43/weights/best.pt | 49.69 MB
+runs/foreign_bird_large_2class_3runs/yolov8m_img960_large_seed44/weights/best.pt | 49.69 MB
+runs/highres_weakaug_compare/yolov8m_img1280_b4_weakaug/weights/best.pt | 197.97 MB
+runs/lightweight_router_fusion_seed44/router_cls_train/yolov8n_cls_route_img224_seed44/weights/best.pt | 2.83 MB
+runs/powerline_seg_prior/unetpp_effb3_img896_b8_ttplapowerline/best.pt | 152.46 MB
+runs/seg517_negative_aware_3runs/yolov8s_seg_img640_negaware_seed42/weights/best.pt | 22.76 MB
+runs/seg517_negative_aware_3runs/yolov8s_seg_img640_negaware_seed43/weights/best.pt | 22.76 MB
+runs/seg517_negative_aware_3runs/yolov8s_seg_img640_negaware_seed44/weights/best.pt | 22.75 MB
+runs/stage10a1_seed44_controlled_hn_screening/training/C0_random_negative_exposure_control/weights/best.pt | 22.75 MB
+runs/stage10a1_seed44_controlled_hn_screening/training/C1_unique_hn_exposure_matched/weights/best.pt | 22.75 MB
+runs/stage10a1_seed44_controlled_hn_screening/training/C2_original_weighted_hn_reproduction/weights/best.pt | 22.75 MB
+runs/stage10a2_three_seed_c0_vs_c1_confirmation/training/seed_42/C0_random_negative_exposure_control/weights/best.pt | 22.75 MB
+runs/stage10a2_three_seed_c0_vs_c1_confirmation/training/seed_42/C1_unique_hn_exposure_matched/weights/best.pt | 22.75 MB
+runs/stage10a2_three_seed_c0_vs_c1_confirmation/training/seed_43/C0_random_negative_exposure_control/weights/best.pt | 22.75 MB
+runs/stage10a2_three_seed_c0_vs_c1_confirmation/training/seed_43/C1_unique_hn_exposure_matched/weights/best.pt | 22.75 MB
+runs/stage10a3_seed43_scene_balanced_hn_diagnostic/training/R33_random_hn_subset/weights/best.pt | 22.75 MB
+runs/stage10a3_seed43_scene_balanced_hn_diagnostic/training/SB33_one_hn_per_scene/weights/best.pt | 22.75 MB
+runs/stage10a4_three_seed_scene_diversity_confirmation/training/seed_42/R33_random_hn_subset/weights/best.pt | 22.75 MB
+runs/stage10a4_three_seed_scene_diversity_confirmation/training/seed_42/SB33_one_hn_per_scene/weights/best.pt | 22.75 MB
+runs/stage10a4_three_seed_scene_diversity_confirmation/training/seed_44/R33_random_hn_subset/weights/best.pt | 22.75 MB
+runs/stage10a4_three_seed_scene_diversity_confirmation/training/seed_44/SB33_one_hn_per_scene/weights/best.pt | 22.75 MB
+runs/stage11b1_unified_3class_detector_baseline/training/seed_42/unified_yolov8m_3class/weights/best.pt | 49.68 MB
+runs/stage11b1_unified_3class_detector_baseline/training/seed_43/unified_yolov8m_3class/weights/best.pt | 49.68 MB
+runs/stage11b1_unified_3class_detector_baseline/training/seed_44/unified_yolov8m_3class/weights/best.pt | 49.68 MB
+runs/stage11d1_external_unified_detector_comparison/training/RTDETR_L_3class/seed_42/RTDETR_L_3class/weights/best.pt | 63.25 MB
+runs/stage11d1_external_unified_detector_comparison/training/RTDETR_L_3class/seed_43/RTDETR_L_3class/weights/best.pt | 63.25 MB
+runs/stage11d1_external_unified_detector_comparison/training/RTDETR_L_3class/seed_44/RTDETR_L_3class/weights/best.pt | 63.25 MB
+runs/stage11d1_external_unified_detector_comparison/training/YOLO11m_3class/seed_42/YOLO11m_3class/weights/best.pt | 38.70 MB
+runs/stage11d1_external_unified_detector_comparison/training/YOLO11m_3class/seed_43/YOLO11m_3class/weights/best.pt | 38.70 MB
+runs/stage11d1_external_unified_detector_comparison/training/YOLO11m_3class/seed_44/YOLO11m_3class/weights/best.pt | 38.70 MB
+runs/stage11d1e_fully_trained_unified_baselines/training/FullyTrained-YOLOv8m/seed_42/FullyTrained-YOLOv8m/weights/best.pt | 49.70 MB
+runs/stage11d1e_fully_trained_unified_baselines/training/FullyTrained-YOLOv8m/seed_43/FullyTrained-YOLOv8m/weights/best.pt | 49.69 MB
+runs/stage11d1e_fully_trained_unified_baselines/training/FullyTrained-YOLOv8m/seed_44/FullyTrained-YOLOv8m/weights/best.pt | 49.69 MB
+runs/stage11d2_homogeneous_dual_detector_comparison/training/seed_42/broken_yolov8s_det/weights/best.pt | 21.47 MB
+runs/stage11d2_homogeneous_dual_detector_comparison/training/seed_43/broken_yolov8s_det/weights/best.pt | 21.47 MB
+runs/stage11d2_homogeneous_dual_detector_comparison/training/seed_44/broken_yolov8s_det/weights/best.pt | 21.47 MB
+runs/stage11d2_v3_controlled_seg_vs_det/training/det/seed_42/controlled_yolov8s_det/weights/best.pt | 21.48 MB
+runs/stage11d2_v3_controlled_seg_vs_det/training/det/seed_43/controlled_yolov8s_det/weights/best.pt | 21.48 MB
+runs/stage11d2_v3_controlled_seg_vs_det/training/det/seed_44/controlled_yolov8s_det/weights/best.pt | 21.48 MB
+runs/stage11d2_v3_controlled_seg_vs_det/training/seg/seed_42/controlled_yolov8s_seg/weights/best.pt | 22.76 MB
+runs/stage11d2_v3_controlled_seg_vs_det/training/seg/seed_43/controlled_yolov8s_seg/weights/best.pt | 22.76 MB
+runs/stage11d2_v3_controlled_seg_vs_det/training/seg/seed_44/controlled_yolov8s_seg/weights/best.pt | 22.76 MB
+runs/stage11d2_v5_controlled_seg_vs_det_150ep/training/det/seed_42/controlled_yolov8s_det/weights/best.pt | 21.49 MB
+runs/stage11d2_v5_controlled_seg_vs_det_150ep/training/det/seed_43/controlled_yolov8s_det/weights/best.pt | 21.49 MB
+runs/stage11d2_v5_controlled_seg_vs_det_150ep/training/det/seed_44/controlled_yolov8s_det/weights/best.pt | 21.49 MB
+runs/stage11d2_v5_controlled_seg_vs_det_150ep/training/seg/seed_42/controlled_yolov8s_seg/weights/best.pt | 22.77 MB
+runs/stage11d2_v5_controlled_seg_vs_det_150ep/training/seg/seed_43/controlled_yolov8s_seg/weights/best.pt | 22.77 MB
+runs/stage11d2_v5_controlled_seg_vs_det_150ep/training/seg/seed_44/controlled_yolov8s_seg/weights/best.pt | 22.77 MB
+runs/stage11d5_fully_trained_yolo11m/training/seed_42/FullyTrained-YOLO11m/weights/best.pt | 38.71 MB
+runs/stage11d5_fully_trained_yolo11m/training/seed_43/FullyTrained-YOLO11m/weights/best.pt | 38.71 MB
+runs/stage11d5_fully_trained_yolo11m/training/seed_44/FullyTrained-YOLO11m/weights/best.pt | 38.71 MB
+runs/stage11d5b_fully_trained_rtdetr_l/training/seed_42/FullyTrained-RTDETR-L/weights/best.pt | 63.25 MB
+runs/stage11d5b_v2_stable_fully_trained_rtdetr_l/training/seed_42/Stable-FullyTrained-RTDETR-L/weights/best.pt | 63.26 MB
+runs/stage11d5b_v2_stable_fully_trained_rtdetr_l/training/seed_43/Stable-FullyTrained-RTDETR-L/weights/best.pt | 63.26 MB
+runs/stage11d5b_v2_stable_fully_trained_rtdetr_l/training/seed_44/Stable-FullyTrained-RTDETR-L/weights/best.pt | 63.26 MB
+runs/stage11d5c_yolo11m_180ep_clean_rerun/training/seed_42/FullyTrained-YOLO11m/weights/best.pt | 38.72 MB
+runs/stage11d5c_yolo11m_180ep_clean_rerun/training/seed_43/FullyTrained-YOLO11m/weights/best.pt | 38.72 MB
+runs/stage11d5c_yolo11m_180ep_clean_rerun/training/seed_44/FullyTrained-YOLO11m/weights/best.pt | 38.72 MB
+runs/stage7b_scene_hn_finetune_seed44_20260719_162133/training/yolov8s_seg_scene_hn_seed44/weights/best.pt | 22.75 MB
+runs/stage7c_3seed_leakage_free_v3/seed_42/det_training/det_seed42/weights/best.pt | 49.67 MB
+runs/stage7c_3seed_leakage_free_v3/seed_42/seg_training/seg_seed42/weights/best.pt | 22.75 MB
+runs/stage7c_3seed_leakage_free_v3/seed_43/det_training/det_seed43/weights/best.pt | 49.67 MB
+runs/stage7c_3seed_leakage_free_v3/seed_43/seg_training/seg_seed43/weights/best.pt | 22.75 MB
+runs/stage7c_3seed_leakage_free_v3/seed_44/det_training/det_seed44/weights/best.pt | 49.67 MB
+runs/stage7c_3seed_leakage_free_v3/seed_44/seg_training/seg_seed44/weights/best.pt | 22.75 MB
+runs/stage7c_detector_hn_finetune_seed44_20260719_164233/training/yolov8m_detector_scene_hn_seed44/weights/best.pt | 49.68 MB
+runs/stage9b2a_matched_seed_pre_hn_baseline_training_v2/seed_42/det_training/baseline_det_seed42/weights/best.pt | 49.68 MB
+runs/stage9b2a_matched_seed_pre_hn_baseline_training_v2/seed_42/seg_training/baseline_seg_seed42/weights/best.pt | 22.75 MB
+runs/stage9b2a_matched_seed_pre_hn_baseline_training_v2/seed_43/det_training/baseline_det_seed43/weights/best.pt | 49.68 MB
+runs/stage9b2a_matched_seed_pre_hn_baseline_training_v2/seed_43/seg_training/baseline_seg_seed43/weights/best.pt | 22.75 MB
+runs/stage9b2a_matched_seed_pre_hn_baseline_training_v2/seed_44/det_training/baseline_det_seed44/weights/best.pt | 49.68 MB
+runs/stage9b2a_matched_seed_pre_hn_baseline_training_v2/seed_44/seg_training/baseline_seg_seed44/weights/best.pt | 22.75 MB
+runs/yolo_baseline/yolov8m_img960_local/weights/best.pt | 197.87 MB
+runs/yolo_baseline_dinov2_hn/yolov8m_img960_b8_dinov2_hn_v1/weights/best.pt | 49.70 MB
+runs/yolo_defect3_baseline/yolov8m_img960_b8_defect3_baseline/weights/best.pt | 49.70 MB
+runs/yolo_defect3_prior_soft/yolov8m_img960_b8_prior_soft_mild/weights/best.pt | 49.70 MB
+runs/yolo_hn_ablation/yolov8m_img960_b8_hn_100/weights/best.pt | 49.71 MB
+runs/yolo_wire_prior_crop/yolov8m_img1280_b4_wire_prior_crop/weights/best.pt | 49.67 MB
+runs/yolov8m_neck_attention_compare/yolov8m_img960_neck_ema/weights/best.pt | 49.70 MB
+runs/yolov8m_neck_attention_compare/yolov8m_img960_neck_simam/weights/best.pt | 49.70 MB
+runs/yolov8m_p2_small_object/yolov8m_p2_img960_mediumaug/weights/best.pt | 63.69 MB
+runs/yolov8m_simam_attention/yolov8m_img960_c2f_simam/weights/best.pt | 49.70 MB

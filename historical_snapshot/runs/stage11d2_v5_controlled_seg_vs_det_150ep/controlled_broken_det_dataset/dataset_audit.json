@@ -1,0 +1,21 @@
+{
+  "source_seg_yaml": "/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/data.yaml",
+  "splits": {
+    "train": {
+      "images": 415,
+      "positive_images": 252,
+      "negative_images": 163,
+      "instances": 761,
+      "fixed201_exact_overlap": 0
+    },
+    "val": {
+      "images": 55,
+      "positive_images": 28,
+      "negative_images": 27,
+      "instances": 75,
+      "fixed201_exact_overlap": 0
+    }
+  },
+  "fixed201_exact_overlap": 0,
+  "overlap_paths": []
+}

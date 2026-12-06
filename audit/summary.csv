@@ -1,0 +1,10 @@
+dataset,total,missing,exact_overlap,possible_group_overlap
+Initial_Seg_Seed43,464,0,45,0
+Initial_NegAware_Seed44,674,0,62,45
+Initial_Det_Seed44,3444,0,69,51
+Final_Seg_HN,470,0,0,0
+Final_Det_Baseline,3324,0,0,0
+Ablation_Seg_Baseline,480,0,0,0
+Ablation_Det_HN,2882,0,0,0
+Unified_Three_Class,3302,0,0,0
+Controlled_Broken_Detection,470,0,0,0

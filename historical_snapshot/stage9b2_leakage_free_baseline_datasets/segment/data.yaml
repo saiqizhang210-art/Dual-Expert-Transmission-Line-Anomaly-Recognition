@@ -1,0 +1,7 @@
+path: /root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/segment
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: broken_strand
+nc: 1

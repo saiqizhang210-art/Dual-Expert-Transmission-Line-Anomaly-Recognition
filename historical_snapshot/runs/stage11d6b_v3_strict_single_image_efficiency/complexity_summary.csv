@@ -1,0 +1,5 @@
+﻿method,parameters_m,gflops,input_protocol,execution
+Proposed-A4,37.647961,218.07898880000002,Seg640 + Det960,both resident; sequential per image
+Fully-YOLOv8m,25.858057,177.91211520000002,960,single unified detector
+YOLO11m-180,20.055321,153.4437504,960,single unified detector
+RTDETR-L-120,32.812241,238.7086848,960,single unified detector

@@ -1,0 +1,6 @@
+path: /root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation
+train: images/train
+val: images/val
+nc: 1
+names:
+  0: broken_strand

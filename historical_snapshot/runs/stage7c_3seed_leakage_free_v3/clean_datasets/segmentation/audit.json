@@ -1,0 +1,10 @@
+{
+  "pool": "/root/autodl-tmp/runs/stage7b_scene_hn_finetune_seed44_20260719_162133/augmented_dataset/data_stage7b.yaml",
+  "pool_images": 649,
+  "kept": 470,
+  "train": 415,
+  "val": 55,
+  "excluded": 179,
+  "train_eval_sha_overlap": 0,
+  "train_eval_group_overlap": 0
+}

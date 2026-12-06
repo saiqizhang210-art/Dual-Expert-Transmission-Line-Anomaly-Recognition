@@ -1,0 +1,61 @@
+{
+  "version": "stage11d2_v5_controlled_seg_vs_det_150ep_20260810",
+  "source_segmentation_data": "/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/data.yaml",
+  "derived_detection_data": "/root/autodl-tmp/runs/stage11d2_v5_controlled_seg_vs_det_150ep/controlled_broken_det_dataset/data.yaml",
+  "dataset_audit": {
+    "source_seg_yaml": "/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/data.yaml",
+    "splits": {
+      "train": {
+        "images": 415,
+        "positive_images": 252,
+        "negative_images": 163,
+        "instances": 761,
+        "fixed201_exact_overlap": 0
+      },
+      "val": {
+        "images": 55,
+        "positive_images": 28,
+        "negative_images": 27,
+        "instances": 75,
+        "fixed201_exact_overlap": 0
+      }
+    },
+    "fixed201_exact_overlap": 0,
+    "overlap_paths": []
+  },
+  "matched_training": {
+    "same_images": true,
+    "same_split": true,
+    "same_max_epochs": 150,
+    "same_patience": 35,
+    "same_imgsz": 640,
+    "same_batch": 8,
+    "same_optimizer": "AdamW",
+    "same_lr0": 0.001,
+    "same_augmentation": true,
+    "different_supervision": "polygon masks vs enclosing bboxes"
+  },
+  "fixed201_used_for_training": false,
+  "fixed_thresholds": {
+    "broken": 0.3,
+    "foreign": 0.25,
+    "bird": 0.25
+  },
+  "winner_rule": "raw maximum among classes passing fixed class thresholds",
+  "paired_statistics": {
+    "bootstrap_reps": 20000,
+    "signflip_reps": 20000,
+    "cluster_unit": "image_path",
+    "seed_repetitions_per_cluster": 3,
+    "mcnemar": "exact two-sided, per seed, for combined accuracy and broken recall"
+  },
+  "cap_limited_warnings": [
+    {
+      "task": "det",
+      "seed": 42,
+      "actual_epochs": 150,
+      "best_epoch": 149
+    }
+  ],
+  "interpretation": "This experiment isolates broken-strand representation under a newly controlled training protocol. It is not a reconstruction of the historical A4 specialist training lineage."
+}

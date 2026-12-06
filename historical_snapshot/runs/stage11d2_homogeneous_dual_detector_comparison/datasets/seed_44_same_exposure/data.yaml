@@ -1,0 +1,5 @@
+path: /root/autodl-tmp/runs/stage11d2_homogeneous_dual_detector_comparison/datasets/seed_44_same_exposure
+train: images/train
+val: images/val
+names:
+  0: broken

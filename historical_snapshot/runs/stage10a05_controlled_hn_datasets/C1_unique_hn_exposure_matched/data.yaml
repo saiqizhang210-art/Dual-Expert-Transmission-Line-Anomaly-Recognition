@@ -1,0 +1,7 @@
+path: /root/autodl-tmp/runs/stage10a05_controlled_hn_datasets/C1_unique_hn_exposure_matched
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: broken_strand
+nc: 1

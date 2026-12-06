@@ -1,0 +1,8 @@
+path: /root/autodl-tmp/foreign_bird_det_2class
+train: images/train
+val: images/valid
+test: images/test
+
+names:
+  0: foreign_object
+  1: bird_nest

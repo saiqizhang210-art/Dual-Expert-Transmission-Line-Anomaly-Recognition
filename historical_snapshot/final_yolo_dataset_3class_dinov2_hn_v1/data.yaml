@@ -1,0 +1,9 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: broken_strand
+  1: foreign_object
+  2: bird_nest

@@ -1,0 +1,11 @@
+path: /root/autodl-tmp/final_yolo_dataset_3class_rebalanced
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: broken_strand
+  1: foreign_object
+  2: bird_nest

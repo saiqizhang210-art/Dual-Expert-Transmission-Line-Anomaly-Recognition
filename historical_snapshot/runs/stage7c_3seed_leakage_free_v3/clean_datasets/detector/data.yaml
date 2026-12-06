@@ -1,0 +1,7 @@
+path: /root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/detector
+train: images/train
+val: images/val
+nc: 2
+names:
+  0: foreign_object
+  1: bird_nest

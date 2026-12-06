@@ -1,0 +1,7 @@
+path: E:\shujuji\selected_foreign_yolo
+train: images/all
+val: images/all
+test: images/all
+
+names:
+  0: foreign_object

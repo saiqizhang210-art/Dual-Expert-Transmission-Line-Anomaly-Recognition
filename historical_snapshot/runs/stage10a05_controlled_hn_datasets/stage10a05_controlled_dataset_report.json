@@ -1,0 +1,99 @@
+{
+  "experiment": "Stage 10A-0.5 controlled hard-negative dataset reconstruction",
+  "script_version": "stage10a05_v1_20260802",
+  "random_seed": 20260802,
+  "design": {
+    "shared_base_unique_images": 429,
+    "shared_positive_unique_images": 280,
+    "shared_ordinary_negative_unique_images": 149,
+    "train_records_each_variant": 512,
+    "control_extra_exposures": 83,
+    "unique_hard_negatives": 63,
+    "ordinary_fill_exposures_in_C1": 20,
+    "targeted_hn_reexposures_in_C2": 20,
+    "validation_records": 51,
+    "test_records": 62
+  },
+  "variants": {
+    "C0_random_negative_exposure_control": {
+      "description": "Base 429 unique images plus 83 repeated exposures of ordinary baseline negatives."
+    },
+    "C1_unique_hn_exposure_matched": {
+      "description": "Base 429 unique images plus 63 unique hard negatives and 20 repeated ordinary-negative exposures."
+    },
+    "C2_original_weighted_hn_reproduction": {
+      "description": "Base 429 unique images plus 63 unique hard negatives and the original 20 targeted HN re-exposures (10 HN images repeated twice)."
+    }
+  },
+  "variant_summaries": {
+    "C0_random_negative_exposure_control": {
+      "variant": "C0_random_negative_exposure_control",
+      "train_records": 512,
+      "train_unique_source_sha256": 429,
+      "train_positive_records": 280,
+      "train_negative_records": 232,
+      "train_unique_positive_sources": 280,
+      "train_unique_negative_sources": 149,
+      "train_hn_records": 0,
+      "train_unique_hn_sources": 0,
+      "ordinary_control_records": 83,
+      "targeted_hn_reexposure_records": 0,
+      "val_records": 51,
+      "test_records": 62,
+      "all_labels_explicit": true,
+      "fixed_test_leakage": 0,
+      "description": "Base 429 unique images plus 83 repeated exposures of ordinary baseline negatives.",
+      "data_yaml": "/root/autodl-tmp/runs/stage10a05_controlled_hn_datasets/C0_random_negative_exposure_control/data.yaml"
+    },
+    "C1_unique_hn_exposure_matched": {
+      "variant": "C1_unique_hn_exposure_matched",
+      "train_records": 512,
+      "train_unique_source_sha256": 492,
+      "train_positive_records": 280,
+      "train_negative_records": 232,
+      "train_unique_positive_sources": 280,
+      "train_unique_negative_sources": 212,
+      "train_hn_records": 63,
+      "train_unique_hn_sources": 63,
+      "ordinary_control_records": 20,
+      "targeted_hn_reexposure_records": 0,
+      "val_records": 51,
+      "test_records": 62,
+      "all_labels_explicit": true,
+      "fixed_test_leakage": 0,
+      "description": "Base 429 unique images plus 63 unique hard negatives and 20 repeated ordinary-negative exposures.",
+      "data_yaml": "/root/autodl-tmp/runs/stage10a05_controlled_hn_datasets/C1_unique_hn_exposure_matched/data.yaml"
+    },
+    "C2_original_weighted_hn_reproduction": {
+      "variant": "C2_original_weighted_hn_reproduction",
+      "train_records": 512,
+      "train_unique_source_sha256": 492,
+      "train_positive_records": 280,
+      "train_negative_records": 232,
+      "train_unique_positive_sources": 280,
+      "train_unique_negative_sources": 212,
+      "train_hn_records": 83,
+      "train_unique_hn_sources": 63,
+      "ordinary_control_records": 0,
+      "targeted_hn_reexposure_records": 20,
+      "val_records": 51,
+      "test_records": 62,
+      "all_labels_explicit": true,
+      "fixed_test_leakage": 0,
+      "description": "Base 429 unique images plus 63 unique hard negatives and the original 20 targeted HN re-exposures (10 HN images repeated twice).",
+      "data_yaml": "/root/autodl-tmp/runs/stage10a05_controlled_hn_datasets/C2_original_weighted_hn_reproduction/data.yaml"
+    }
+  },
+  "consistency_checks": {
+    "all_variants_train_records_equal": true,
+    "all_variants_positive_records_equal": true,
+    "all_variants_val_records_equal": true,
+    "all_variants_test_records_equal": true,
+    "all_labels_explicit": true,
+    "all_fixed_test_leakage_zero": true
+  },
+  "interpretation": {
+    "C0_vs_C1": "Effect of replacing 63 ordinary-negative repeat exposures with 63 unique hard-negative images, while total training records remain fixed.",
+    "C1_vs_C2": "Effect of directing the remaining 20 repeat exposures to the original 10 hard negatives instead of ordinary negatives."
+  }
+}

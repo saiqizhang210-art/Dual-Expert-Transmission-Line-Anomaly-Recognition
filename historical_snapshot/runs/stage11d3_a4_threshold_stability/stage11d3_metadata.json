@@ -1,0 +1,38 @@
+{
+  "version": "stage11d3_a4_threshold_stability_v1_20260810",
+  "experiment": "A4 class-specific threshold stability analysis",
+  "formal_default_thresholds": {
+    "broken": 0.3,
+    "foreign": 0.25,
+    "bird": 0.25
+  },
+  "one_factor_grids": {
+    "broken": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4
+    ],
+    "foreign": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35
+    ],
+    "bird": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35
+    ]
+  },
+  "important_interpretation": [
+    "The fixed201 set is used only for descriptive post-hoc sensitivity/stability characterization.",
+    "The formal operating point remains 0.30/0.25/0.25 and must not be replaced by the best-performing point on fixed201.",
+    "Only one class threshold is varied at a time; the other two remain at the predetermined formal values.",
+    "Winner rule is the raw maximum confidence among classes that pass their class-specific thresholds."
+  ]
+}

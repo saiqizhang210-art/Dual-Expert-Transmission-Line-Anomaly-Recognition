@@ -1,0 +1,3 @@
+﻿task,source_yaml,output_yaml,source_train,kept_train,removed_train,source_val,kept_val,removed_val,source_test,kept_test,train_leakage_after_rebuild,val_leakage_after_rebuild,removed_reason_counts
+segment,/root/autodl-tmp/stage7b_rebuilt_base_seed44_20260719_162130/data.yaml,/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/segment/data.yaml,497,429,68,62,51,11,62,62,0,0,"{""identical_sha256"": 24, ""same_basename"": 24, ""same_canonical_source"": 24, ""same_normal_test_scene"": 55}"
+detect,/root/autodl-tmp/foreign_bird_large_2class_seed42/data.yaml,/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml,3062,2956,106,382,368,14,386,386,0,0,"{""identical_sha256"": 69, ""same_normal_test_scene"": 51}"

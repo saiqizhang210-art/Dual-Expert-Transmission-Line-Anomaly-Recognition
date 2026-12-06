@@ -1,0 +1,14 @@
+{
+  "version": "stage11d6b_v3_strict_single_image_efficiency_20260819",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.1.2+cu121",
+  "seed_weight": 44,
+  "n_images": 201,
+  "true_batch": 1,
+  "precision": "FP16",
+  "short_warmup_images": 12,
+  "fullset_priming_passes": 1,
+  "recorded_repeats": 5,
+  "source_protocol": "one image path string per model.predict call",
+  "latency_definition": "steady-state wall-clock image loading + preprocessing + inference + postprocessing; A4 sequential Seg640 then Det960 per image"
+}

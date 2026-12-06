@@ -1,0 +1,38 @@
+{
+  "experiment": "cross-expert Platt calibration",
+  "training_performed": false,
+  "model_inference_performed": false,
+  "calibration_fit_split": "validation",
+  "fixed201_used_for_calibration_fit": false,
+  "fixed201_used_for_threshold_tuning": false,
+  "thresholds": {
+    "broken_strand": 0.3,
+    "foreign_object": 0.25,
+    "bird_nest": 0.25
+  },
+  "decision_rule": {
+    "gating": "raw class-specific thresholds",
+    "zero_candidate": "reject",
+    "single_candidate": "direct accept",
+    "multi_candidate": "argmax calibrated probability among gated candidates"
+  },
+  "validation_counts": {
+    "broken_strand": 117,
+    "foreign_object": 14,
+    "bird_nest": 38,
+    "normal": 40
+  },
+  "fixed201_counts": {
+    "broken_strand": 59,
+    "foreign_object": 15,
+    "bird_nest": 12,
+    "normal": 115
+  },
+  "conflict_change_stats": {
+    "total_conflict_rows": 15,
+    "prediction_changed": 4,
+    "corrected_by_calibration": 0,
+    "worsened_by_calibration": 4
+  },
+  "output_dir": "/root/autodl-tmp/runs/stage11d9_platt_calibration"
+}

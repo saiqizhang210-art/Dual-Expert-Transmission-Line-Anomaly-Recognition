@@ -1,0 +1,135 @@
+{
+  "experiment": "Stage 9B-2A0 leakage-free baseline dataset rebuild",
+  "script_version": "stage9b2a0_v2_20260802",
+  "fixed_system_test_count": 201,
+  "normal_test_scene_count": 60,
+  "source_datasets": {
+    "segment": {
+      "yaml": "/root/autodl-tmp/stage7b_rebuilt_base_seed44_20260719_162130/data.yaml",
+      "names": [
+        "broken_strand"
+      ],
+      "train_count": 497,
+      "val_count": 62,
+      "test_count": 62
+    },
+    "detect": {
+      "yaml": "/root/autodl-tmp/foreign_bird_large_2class_seed42/data.yaml",
+      "names": [
+        "foreign_object",
+        "bird_nest"
+      ],
+      "train_count": 3062,
+      "val_count": 382,
+      "test_count": 386
+    }
+  },
+  "rebuilt_datasets": [
+    {
+      "task": "segment",
+      "source_yaml": "/root/autodl-tmp/stage7b_rebuilt_base_seed44_20260719_162130/data.yaml",
+      "destination_root": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/segment",
+      "names": [
+        "broken_strand"
+      ],
+      "output_yaml": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/segment/data.yaml",
+      "split_counts": {
+        "train": {
+          "source_count": 497,
+          "kept_count": 429,
+          "removed_count": 68
+        },
+        "val": {
+          "source_count": 62,
+          "kept_count": 51,
+          "removed_count": 11
+        },
+        "test": {
+          "source_count": 62,
+          "kept_count": 62,
+          "removed_count": 0
+        }
+      },
+      "removed_reason_counts": {
+        "same_normal_test_scene": 55,
+        "same_basename": 24,
+        "same_canonical_source": 24,
+        "identical_sha256": 24
+      }
+    },
+    {
+      "task": "detect",
+      "source_yaml": "/root/autodl-tmp/foreign_bird_large_2class_seed42/data.yaml",
+      "destination_root": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect",
+      "names": [
+        "foreign_object",
+        "bird_nest"
+      ],
+      "output_yaml": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml",
+      "split_counts": {
+        "train": {
+          "source_count": 3062,
+          "kept_count": 2956,
+          "removed_count": 106
+        },
+        "val": {
+          "source_count": 382,
+          "kept_count": 368,
+          "removed_count": 14
+        },
+        "test": {
+          "source_count": 386,
+          "kept_count": 386,
+          "removed_count": 0
+        }
+      },
+      "removed_reason_counts": {
+        "identical_sha256": 69,
+        "same_normal_test_scene": 51
+      }
+    }
+  ],
+  "verification": [
+    {
+      "task": "segment",
+      "output_yaml": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/segment/data.yaml",
+      "train_count": 429,
+      "train_exact_path_overlap": 0,
+      "train_same_basename_overlap": 0,
+      "train_same_canonical_source_overlap": 0,
+      "train_identical_sha256_overlap": 0,
+      "train_same_normal_test_scene_overlap": 0,
+      "val_count": 51,
+      "val_exact_path_overlap": 0,
+      "val_same_basename_overlap": 0,
+      "val_same_canonical_source_overlap": 0,
+      "val_identical_sha256_overlap": 0,
+      "val_same_normal_test_scene_overlap": 0,
+      "test_count": 62
+    },
+    {
+      "task": "detect",
+      "output_yaml": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml",
+      "train_count": 2956,
+      "train_exact_path_overlap": 0,
+      "train_same_basename_overlap": 0,
+      "train_same_canonical_source_overlap": 0,
+      "train_identical_sha256_overlap": 0,
+      "train_same_normal_test_scene_overlap": 0,
+      "val_count": 368,
+      "val_exact_path_overlap": 0,
+      "val_same_basename_overlap": 0,
+      "val_same_canonical_source_overlap": 0,
+      "val_identical_sha256_overlap": 0,
+      "val_same_normal_test_scene_overlap": 0,
+      "test_count": 386
+    }
+  ],
+  "next_step": {
+    "training_script": "/root/autodl-tmp/run_stage9b2a_matched_seed_pre_hn_baseline_training.py",
+    "environment": {
+      "SEG_BASELINE_YAML": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/segment/data.yaml",
+      "DET_BASELINE_YAML": "/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml"
+    }
+  }
+}

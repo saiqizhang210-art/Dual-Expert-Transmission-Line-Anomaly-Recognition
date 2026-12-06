@@ -1,0 +1,6 @@
+path: E:\shujuji\干净分割引导导线检测数据集\broken_strand_seg_all_labeled
+train: images/all
+val: images/all
+
+names:
+  0: broken_strand

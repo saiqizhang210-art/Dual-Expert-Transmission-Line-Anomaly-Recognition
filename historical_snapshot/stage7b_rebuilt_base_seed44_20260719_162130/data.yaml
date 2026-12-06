@@ -1,0 +1,7 @@
+path: /root/autodl-tmp/stage7b_rebuilt_base_seed44_20260719_162130
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+  0: broken_strand

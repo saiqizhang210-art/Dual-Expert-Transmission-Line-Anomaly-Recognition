@@ -1,0 +1,8 @@
+path: /root/autodl-tmp/foreign_bird_large_2class_seed42
+train: images/train
+val: images/valid
+test: images/test
+
+names:
+  0: foreign_object
+  1: bird_nest

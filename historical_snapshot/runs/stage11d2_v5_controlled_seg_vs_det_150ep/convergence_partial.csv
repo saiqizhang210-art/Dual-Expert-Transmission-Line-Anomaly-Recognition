@@ -1,0 +1,7 @@
+﻿task,seed,max_epochs,actual_epochs,best_epoch,best_epoch_raw_csv,epoch_index_offset,best_metric_name,best_metric,early_stopped,cap_limited_warning
+seg,42,150,150,115,115,0,metrics/mAP50-95(M),0.45875,False,False
+det,42,150,150,149,149,0,metrics/mAP50-95(B),0.58528,False,True
+seg,43,150,150,100,100,0,metrics/mAP50-95(M),0.43311,False,False
+det,43,150,150,132,132,0,metrics/mAP50-95(B),0.552,False,False
+seg,44,150,150,115,115,0,metrics/mAP50-95(M),0.4374,False,False
+det,44,150,149,114,114,0,metrics/mAP50-95(B),0.53413,True,False

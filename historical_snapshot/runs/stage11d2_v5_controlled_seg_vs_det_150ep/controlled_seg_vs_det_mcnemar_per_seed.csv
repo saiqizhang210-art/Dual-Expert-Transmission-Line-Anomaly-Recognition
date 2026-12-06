@@ -1,0 +1,7 @@
+﻿seed,metric,seg_only_correct,det_only_correct,discordant_pairs,exact_mcnemar_p
+42,combined_accuracy,5,10,15,0.3017578125
+42,broken_recall,2,2,4,1.0
+43,combined_accuracy,5,5,10,1.0
+43,broken_recall,1,4,5,0.375
+44,combined_accuracy,3,15,18,0.007537841796875
+44,broken_recall,0,5,5,0.0625

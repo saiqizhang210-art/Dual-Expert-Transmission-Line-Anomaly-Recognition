@@ -1,0 +1,4 @@
+﻿seed,seg_weight,det_weight
+42,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/seed_42/seg_training/seg_seed42/weights/best.pt,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/seed_42/det_training/det_seed42/weights/best.pt
+43,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/seed_43/seg_training/seg_seed43/weights/best.pt,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/seed_43/det_training/det_seed43/weights/best.pt
+44,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/seed_44/seg_training/seg_seed44/weights/best.pt,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/seed_44/det_training/det_seed44/weights/best.pt

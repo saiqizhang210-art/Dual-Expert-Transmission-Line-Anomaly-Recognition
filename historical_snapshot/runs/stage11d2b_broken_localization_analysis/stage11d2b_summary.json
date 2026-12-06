@@ -1,0 +1,16 @@
+{
+  "version": "stage11d2b_broken_localization_analysis_v1_20260810",
+  "source": "stage7c_validation",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "vis_seed": 44,
+  "interpretation": [
+    "Official box/mask AP is measured on Stage7C validation.",
+    "Custom pixel geometry compares Seg mask with GT polygon; Detector bbox is rasterized as a rectangular mask against the same GT polygon.",
+    "Pixel IoU/Dice/spill therefore measure spatial representation quality, not image-level classification.",
+    "No retraining and no threshold retuning are performed."
+  ]
+}

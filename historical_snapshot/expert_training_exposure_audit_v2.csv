@@ -1,0 +1,10 @@
+﻿run,status,task,data_yaml,train_images,max_epochs,actual_epochs,best_epoch,best_metric,batch,imgsz,steps_per_epoch,image_exposures,approx_optimizer_steps,optimizer,lr0
+Seg-Base-43,SOURCE_DATA_MISSING,segment,/root/autodl-tmp/seg517_3runs_datasets/seed_43/data.yaml,,100,100,86,0.431,8,640,,,,AdamW,0.001
+Seg-NegAware-44,SOURCE_DATA_MISSING,segment,/root/autodl-tmp/seg517_negative_aware_3runs_datasets/seed_44/data_mixed.yaml,,80,33,4,0.50101,8,640,,,,AdamW,0.0005
+Stage7C-Seg-42,OK,segment,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/data.yaml,415.0,30,30,28,0.55397,16,640,26.0,12450.0,780.0,AdamW,0.0003
+Stage7C-Seg-43,OK,segment,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/data.yaml,415.0,30,30,19,0.55757,16,640,26.0,12450.0,780.0,AdamW,0.0003
+Stage7C-Seg-44,OK,segment,/root/autodl-tmp/runs/stage7c_3seed_leakage_free_v3/clean_datasets/segmentation/data.yaml,415.0,30,13,4,0.53678,16,640,26.0,5395.0,338.0,AdamW,0.0003
+ForeignBird-Base-44,OK,detect,/root/autodl-tmp/foreign_bird_large_2class_seed42/data.yaml,3062.0,120,120,92,0.6638,8,960,383.0,367440.0,45960.0,AdamW,0.001
+A4-Det-42,OK,detect,/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml,2956.0,25,18,11,0.67894,8,960,370.0,53208.0,6660.0,AdamW,0.0002
+A4-Det-43,OK,detect,/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml,2956.0,25,19,12,0.68129,8,960,370.0,56164.0,7030.0,AdamW,0.0002
+A4-Det-44,OK,detect,/root/autodl-tmp/stage9b2_leakage_free_baseline_datasets/detect/data.yaml,2956.0,25,21,14,0.67659,8,960,370.0,62076.0,7770.0,AdamW,0.0002
