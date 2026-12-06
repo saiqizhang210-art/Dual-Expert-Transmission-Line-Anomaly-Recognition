@@ -24,3 +24,13 @@ The asset bundle is stored separately. See [private packaging and restoration](d
 ## Historical records
 
 The original README is retained in `docs/README_INITIAL_DRAFT.md` after preparation. Original training scripts are unchanged. Some historical scripts train models or overwrite outputs; inspect before running. `SHA256SUMS.txt` belongs to the initial draft and is archived separately during preparation; the new manifest covers the current code snapshot.
+
+
+## Licensing and Citation
+
+- [Code and model licensing](CODE_LICENSE.md)
+- [Dataset licensing](DATA_LICENSE.md)
+- [Citation information](CITATION.md)
+
+Please respect the applicable licenses and acknowledge
+the original research when using these materials.
